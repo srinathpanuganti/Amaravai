@@ -10,10 +10,10 @@ import { Percent, Gift, Calendar, Clock, Star, Users, Utensils } from "lucide-re
 const currentPromotions = [
   {
     title: "Grand Opening Special",
-    discount: "25% OFF",
-    description: "Celebrate our Charlotte location opening with 25% off your entire order",
-    validUntil: "December 31, 2024",
-    code: "CHARLOTTE25",
+    discount: "20% OFF",
+    description: "Celebrate our Charlotte location opening with 20% off your entire order",
+    validUntil: "December 31, 2025",
+    code: "CHARLOTTE20",
     terms: "Valid for dine-in and takeout. Cannot be combined with other offers.",
     icon: Star,
     color: "bg-gradient-to-r from-orange-500 to-red-500",

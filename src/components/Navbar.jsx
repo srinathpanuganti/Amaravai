@@ -59,7 +59,7 @@ const Navbar = () => {
           <div className="hidden xl:flex items-center space-x-4">
             <div className="flex items-center space-x-1 text-sm text-gray-600">
               <MapPin className="h-4 w-4" />
-              <span>Charlotte, NC</span>
+              <span>9 Hendrix Dr, Greenville</span>
             </div>
             <Button variant="outline" size="sm">
               <Phone className="h-4 w-4 mr-2" />

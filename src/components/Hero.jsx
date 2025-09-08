@@ -30,7 +30,7 @@ const Hero = () => {
           </h1>
           
           <p className="text-xl md:text-2xl text-gray-200 mb-8 leading-relaxed">
-            Experience the finest Indian cuisine in Charlotte. From traditional recipes to modern presentations, 
+            Experience the finest Indian cuisine in Amaravati. From traditional recipes to modern presentations, 
             every dish tells a story of authentic flavors and culinary artistry.
           </p>
 
@@ -73,7 +73,7 @@ const Hero = () => {
       <div className="absolute bottom-8 right-8 hidden lg:block">
         <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 shadow-2xl">
           <div className="text-sm text-gray-600 mb-1">Now in</div>
-          <div className="text-2xl font-bold text-gray-900">Charlotte, NC</div>
+          <div className="text-2xl font-bold text-gray-900">Greenville</div>
         </div>
       </div>
     </div>

@@ -77,50 +77,50 @@ const achievements = [
   { number: "15+", label: "Years of Excellence", icon: Clock },
   { number: "25+", label: "Cities Nationwide", icon: MapPin },
   { number: "50K+", label: "Happy Customers", icon: Users },
-  { number: "#1", label: "Indian Chain in USA", icon: Star }
+  { number: "#1", label: "Indian Chain", icon: Star }
 ];
 
 const OurStory = () => {
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="bg-gray-50">
       <Navbar />
       
       <PageHeader
         title="Our Story"
         subtitle="A Journey of Authentic Flavors"
-        description="From humble beginnings to becoming America's #1 Indian restaurant chain, our story is one of passion, authenticity, and the dream to share India's rich culinary heritage."
+        description="From humble beginnings to becoming #1 Indian restaurant chain, our story is one of passion, authenticity, and the dream to share India's rich culinary heritage."
         badge="Since 2008"
         backgroundImage="https://images.unsplash.com/photo-1585937421612-70a008356fbe?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBmb29kfGVufDB8fHx8MTc1NzI0ODMzMXww&ixlib=rb-4.1.0&q=85"
       />
 
       {/* Mission Statement */}
-      <section className="py-16 bg-white">
+      <section className="py-3 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-4xl mx-auto">
             <Badge className="bg-orange-100 text-orange-700 mb-6">
               Our Mission
             </Badge>
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-              Bringing India's Culinary Heritage to America
+              Bringing India's Culinary Heritage to Greenville
             </h2>
             <p className="text-lg md:text-xl text-gray-600 leading-relaxed mb-8">
-              At Bawarchi, we are more than just a restaurant - we are cultural ambassadors, 
+              At Amaravati, we are more than just a restaurant - we are cultural ambassadors, 
               sharing the vibrant flavors, traditions, and hospitality of India with communities 
-              across America. Every dish we serve carries the story of its origin, prepared with 
+              across Greenville. Every dish we serve carries the story of its origin, prepared with 
               the same love and authenticity as it would be in an Indian home.
             </p>
-            <div className="bg-gradient-to-r from-orange-50 to-red-50 rounded-2xl p-8">
+            <div className="bg-gradient-to-r from-orange-50 to-red-50 rounded-2xl p-8 mt-10">
               <p className="text-xl font-medium text-gray-900 italic">
                 "Food is our love language, and through every meal, we share a piece of India's heart with you."
               </p>
-              <p className="text-gray-600 mt-2">- The Bawarchi Family</p>
+              <p className="text-gray-600 mt-2">- The Amaravati Family</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Timeline */}
-      <section className="py-16 bg-gray-50">
+      {/* <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
@@ -164,7 +164,7 @@ const OurStory = () => {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Core Values */}
       <FeatureGrid
@@ -224,7 +224,7 @@ const OurStory = () => {
               
               <div className="space-y-6 text-gray-600 text-lg leading-relaxed">
                 <p>
-                  At Bawarchi, we believe that food is the universal language of love and connection. 
+                  At Amaravati, we believe that food is the universal language of love and connection. 
                   Every recipe we serve has been carefully preserved and passed down through generations, 
                   carrying with it the stories and traditions of India's diverse culinary landscape.
                 </p>
@@ -260,24 +260,24 @@ const OurStory = () => {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <Badge className="bg-orange-100 text-orange-700 mb-6">
-            Welcome Charlotte
+            Welcome Greenville
           </Badge>
           
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-            Now Serving Charlotte, North Carolina
+            Now Serving Greenville
           </h2>
           
           <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-            We are thrilled to bring our authentic Indian flavors to the vibrant city of Charlotte. 
-            As we continue our journey of sharing India's culinary heritage across America, 
-            Charlotte represents an exciting new chapter in our story. We look forward to becoming 
+            We are thrilled to bring our authentic Indian flavors to the vibrant city of Greenville. 
+            As we continue our journey of sharing India's culinary heritage across Greenville, 
+            Amaravati represents an exciting new chapter in our story. We look forward to becoming 
             a cherished part of this wonderful community and serving you with the same passion 
-            and authenticity that has made us America's #1 Indian restaurant chain.
+            and authenticity that has made us Greenville's #1 Indian restaurant chain.
           </p>
           
           <div className="bg-gradient-to-r from-orange-100 to-red-100 rounded-2xl p-8 inline-block">
             <p className="text-2xl font-bold text-gray-900 mb-2">
-              Welcome to the Bawarchi Family!
+              Welcome to the Amaravati Family!
             </p>
             <p className="text-gray-600">
               We can't wait to serve you and share our story through every delicious bite.

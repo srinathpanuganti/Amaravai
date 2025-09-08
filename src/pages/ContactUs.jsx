@@ -190,7 +190,7 @@ const ContactUs = () => {
                   <div className="flex items-center space-x-4 p-4 bg-gray-50 rounded-lg">
                     <Phone className="h-8 w-8 text-orange-600" />
                     <div>
-                      <div className="font-semibold text-gray-900">(704) 123-4567</div>
+                      <div className="font-semibold text-gray-900"><p>+1 (864) 451-7050</p> <p>+1 864-636-5766</p></div>
                       <div className="text-sm text-gray-600">Call us for reservations & inquiries</div>
                     </div>
                   </div>
@@ -198,7 +198,7 @@ const ContactUs = () => {
                   <div className="flex items-center space-x-4 p-4 bg-gray-50 rounded-lg">
                     <Mail className="h-8 w-8 text-orange-600" />
                     <div>
-                      <div className="font-semibold text-gray-900">hello@bawarchicharlotte.com</div>
+                      <div className="font-semibold text-gray-900">xxx@amaravati.com</div>
                       <div className="text-sm text-gray-600">Email us anytime</div>
                     </div>
                   </div>
@@ -206,7 +206,7 @@ const ContactUs = () => {
                   <div className="flex items-center space-x-4 p-4 bg-gray-50 rounded-lg">
                     <MapPin className="h-8 w-8 text-orange-600" />
                     <div>
-                      <div className="font-semibold text-gray-900">Charlotte, NC</div>
+                      <div className="font-semibold text-gray-900">9 Hendrix Dr, Greenville, SC 29607</div>
                       <div className="text-sm text-gray-600">Visit us in person</div>
                     </div>
                   </div>

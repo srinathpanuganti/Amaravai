@@ -22,18 +22,18 @@ const About = () => {
             </Badge>
             
             <h2 className="text-4xl font-bold text-gray-900 mb-6">
-              Bringing Authentic Indian Flavors to Charlotte
+              Bringing Authentic Indian Flavors
             </h2>
             
             <div className="space-y-6 text-gray-600 text-lg leading-relaxed">
               <p>
-                At Bawarchi, we believe that great food brings people together. Our journey began 
+                At Amaravati, we believe that great food brings people together. Our journey began 
                 with a simple mission: to share the rich, diverse flavors of Indian cuisine with 
                 communities across America.
               </p>
               
               <p>
-                Every dish at Bawarchi tells a story - from the aromatic biryanis of Hyderabad to 
+                Every dish at Amaravati tells a story - from the aromatic biryanis of Hyderabad to 
                 the tandoori specialties of Punjab. We use traditional cooking methods, premium 
                 ingredients, and family recipes passed down through generations.
               </p>
@@ -84,7 +84,7 @@ const About = () => {
               <div className="text-center">
                 <div className="text-2xl font-bold text-orange-600 mb-1">#1</div>
                 <div className="text-sm text-gray-600">Indian Restaurant Chain</div>
-                <div className="text-sm text-gray-600">in USA</div>
+                <div className="text-sm text-gray-600"></div>
               </div>
             </div>
           </div>

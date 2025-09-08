@@ -18,7 +18,7 @@ const features = [
   {
     icon: Award,
     title: "Award Winning",
-    description: "#1 Indian Restaurant Chain in USA, now serving Charlotte",
+    description: "#1 Indian Restaurant Chain, now serving Greenville",
     badge: "Excellence"
   },
   {
@@ -30,7 +30,7 @@ const features = [
   {
     icon: MapPin,
     title: "Prime Location",
-    description: "Conveniently located in the heart of Charlotte, NC",
+    description: "Conveniently located in the heart of Greenville",
     badge: "Convenience"
   },
   {
@@ -45,7 +45,7 @@ const Features = () => {
   return (
     <section className="py-20 bg-white">
       <FeatureGrid
-        title="Why Choose Bawarchi?"
+        title="Why Choose Amaravati?"
         subtitle="Experience the difference that authentic ingredients, traditional cooking methods, and passionate service make in every dish we serve."
         features={features}
         columns={3}

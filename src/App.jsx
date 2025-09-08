@@ -8,11 +8,13 @@ import Promotions from "./pages/Promotions";
 import ContactUs from "./pages/ContactUs";
 import OurStory from "./pages/OurStory";
 import { Toaster } from "./components/ui/toaster";
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
   return (
     <div className="App">
       <BrowserRouter>
+        <ScrollToTop />
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/menu" element={<Menu />} />

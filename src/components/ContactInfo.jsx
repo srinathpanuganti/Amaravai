@@ -8,15 +8,15 @@ const ContactInfo = ({ showMap = false }) => {
     {
       icon: MapPin,
       title: "Visit Us",
-      primary: "Charlotte, NC",
-      secondary: "Prime location in the heart of Charlotte",
+      primary: "9 Hendrix Dr, Greenville, SC 29607",
+      secondary: "Prime location in the heart of Greenville",
       action: "Get Directions"
     },
     {
       icon: Phone,
       title: "Call Us",
-      primary: "(704) 123-4567",
-      secondary: "Available 7 days a week",
+      primary: "+1 (864) 451-7050",
+      secondary: "+1 864-636-5766",
       action: "Call Now"
     },
     {
@@ -29,7 +29,7 @@ const ContactInfo = ({ showMap = false }) => {
     {
       icon: Mail,
       title: "Email",
-      primary: "hello@bawarchicharlotte.com",
+      primary: "xxx@amaravati.com",
       secondary: "We'll respond within 24 hours",
       action: "Send Email"
     }
@@ -91,10 +91,10 @@ const ContactInfo = ({ showMap = false }) => {
               <Star className="h-6 w-6 fill-current" />
             </div>
             <h3 className="text-2xl font-bold text-gray-900 mb-2">
-              #1 Indian Restaurant Chain in USA
+              #1 Indian Restaurant Chain
             </h3>
             <p className="text-gray-600">
-              Join thousands of satisfied customers who choose Bawarchi for authentic Indian cuisine
+              Join thousands of satisfied customers who choose Amaravati for authentic Indian cuisine
             </p>
           </div>
           

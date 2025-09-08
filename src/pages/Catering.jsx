@@ -109,7 +109,7 @@ const Catering = () => {
       />
 
       <FeatureGrid
-        title="Why Choose Bawarchi Catering?"
+        title="Why Choose Amaravati Catering?"
         subtitle="Experience the difference that authentic ingredients, professional service, and passionate attention to detail make for your special events."
         features={cateringServices}
         columns={3}
